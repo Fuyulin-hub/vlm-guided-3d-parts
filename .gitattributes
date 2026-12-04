@@ -25,5 +25,6 @@
 reproducibility/table2_pilot5/source/* -text -whitespace
 reproducibility/table2_pilot5/source_hashes.json -text
 scripts/run_qwen_sam2_guidance_v4.py -text -whitespace
+scripts/qwen38/*.py -text -whitespace
 # Generated SVG path wrapping intentionally contains trailing separators.
 manuscript/ijcv_english/fig_method_profile_heatmap_single_column.svg -whitespace

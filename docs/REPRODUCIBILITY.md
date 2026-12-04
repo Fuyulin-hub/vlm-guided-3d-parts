@@ -1,6 +1,6 @@
 # Reproducibility scope
 
-This release organizes local sources. It does not certify current experiment-server state or release the dataset.
+The [AnchorPart-360 archive](../README.md#anchorpart-360-dataset) provides the source images, human-corrected color guidance, and UID list for the 360-object evaluation subset. Reproducing the output and projection scores also requires the models and run artifacts listed below.
 
 ## Source identity
 
@@ -11,6 +11,9 @@ This release organizes local sources. It does not certify current experiment-ser
 | Maintained V5 at packaging | f7ec454d6938ee5121b2d100894cef8952ce38aa017e1e41b1b1bc145b2327fa |
 | Metrics module | 2e90fdb32004384059ca02234a8dc8a21783cb8639527c687798dae6f97adc1e |
 | Ablation controls | ba39a2dae553038d480dd14c0cbccd6333cdbf591f119178b71523a9e577012c |
+| Qwen3.8-27B V5 driver | c6b99e59b8e5305c83ca6a52e37860d2ebd7cf0b0315a1715629908b47683ac0 |
+| Qwen3.8-27B V4 helper | 3e8c80350bf12f4968eec4674d8b15c1357304f48ae1be6c71d7b875abeea141 |
+| Qwen3.8-27B annotation helper | 47ceaaedc57336c835d970f09d381fb9d9f9a613a5a70ba96182b8c5f1de522f |
 
 The helper was recovered from matching local pilot source copies and checked against the original hash manifest. The full eleven-file pilot source is under reproducibility/table2_pilot5. Preserve hashes emitted by future runs rather than assuming they match this table.
 
@@ -22,10 +25,10 @@ Synthetic CPU regression tests; configuration-only guidance smoke check; frozen 
 
 ## External requirements
 
-- The exact approved roster and each table's eligible subset; final 500 and historical 500/527/545 are not interchangeable.
-- RAW, geometry, predicted labels, human references, and reference-readiness records.
+- The UID roster and eligible subset for each additional analysis.
+- Geometry, predicted labels, and reference-readiness records.
 - Models, checkpoints, upstream licenses, and actual GPU/software environment.
 - Complete server camera/acceptance snapshots, full-cohort batch drivers, and prediction commits.
 - Per-object records for recomputing aggregates and checking object-weighted versus group-weighted means.
 
-Do not infer a cohort from successful outputs, choose cameras by D part scores, or replace missing files with same-UID artifacts from a different run. The manuscript remains a working submission document with explicitly recorded limitations. Code publication does not release the dataset or grant rights over third-party assets.
+Use the designated roster, fixed cameras, and versioned inputs for the analysis being reproduced. The dataset manifest provides third-party attribution and license information.

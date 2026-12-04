@@ -1,4 +1,18 @@
-# Source packaging checks — 2026-11-09
+# Source and data release checks
+
+## AnchorPart-360 · 2026-12-04
+
+| Check | Result |
+|---|---|
+| Python CPU suite | 128 passed, 1 EGL test deselected |
+| Guidance configuration | The Qwen3-VL-4B and Qwen3.8-27B drivers both selected the 360 UIDs in the release manifest |
+| Qwen3.8-27B source | Three file hashes matched the server inference bundle |
+| Dataset | The 360 UIDs matched the Table I and 2D evaluation records. All 720 PNGs and their manifest checksums passed verification |
+| Attribution | The manifest contains a creator, original asset URL, and license for all 360 UIDs |
+
+The archive SHA-256 is `25d761daffe71f13db33cf742c6f8f6ac5639a58cec4fdfebd1eee2b0a662677`.
+
+## Source packaging checks · 2026-11-09
 
 Verified on the local Windows host with Python 3.13 and Node.js. No experiment server was contacted, no model inference was run, and no scientific scores were recomputed during packaging.
 

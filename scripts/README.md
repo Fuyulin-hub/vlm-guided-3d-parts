@@ -3,6 +3,7 @@
 | Entry point | Role |
 |---|---|
 | `run_qwen_sam2_guidance_v5_feedback.py` | Qwen3-VL planning, SAM2 masks, one-pass audit, point-aware assembly |
+| `qwen38/run_qwen_sam2_guidance_v5_feedback.py` | Guidance driver used with Qwen3.8-27B |
 | `run_qwen_sam2_guidance_v4.py` | Original V5 helper: prompts and model adapters |
 | `table2_ablation_controls.py` | Controlled-ablation helpers, not a batch launcher |
 | `paper_table_metrics.py` | Integer-label metrics and group/object summaries |

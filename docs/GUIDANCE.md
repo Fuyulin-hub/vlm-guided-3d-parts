@@ -9,6 +9,8 @@ assemblies,YOUR_UID,/absolute/path/to/source_rgba.png
 
 The image must match the UID and source geometry version. Foreground is alpha > 10. Prompts use original image resolution. Supply the palette as JSON; integer labels remain the preferred evaluation representation.
 
+The AnchorPart-360 archive includes an input manifest with paths relative to the extracted directory. Run the driver from that directory with an absolute path to the script, or use absolute values in the manifest's `input_rgba` column.
+
 ## Configuration check
 
 ~~~bash
@@ -39,6 +41,10 @@ python scripts/run_qwen_sam2_guidance_v5_feedback.py \
 ~~~
 
 Use a fresh output root and preserve the actual environment, checkpoint/source hashes, and input identities. Existing annotations/guidance are skipped by default; inspect provenance before assigning them to a new run. `--allow-overwrite` is an explicit override, not part of this command. See `--help` for UID and group selection.
+
+## Qwen3.8-27B
+
+For the Qwen3.8-27B configuration, use `scripts/qwen38/run_qwen_sam2_guidance_v5_feedback.py` in the commands above and pass `--model /absolute/path/to/Qwen3.8-27B`. The release preserves the driver and its two helper files from the inference bundle. Use a Transformers environment that supports the checkpoint and `AutoModelForImageTextToText`. The model is loaded in BF16.
 
 ## Outputs
 
